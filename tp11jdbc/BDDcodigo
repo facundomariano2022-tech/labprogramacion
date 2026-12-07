@@ -1,0 +1,12 @@
+CREATE DATABASE empresa;
+
+USE empresa;
+
+CREATE TABLE vendedores (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nombre VARCHAR(50),
+    apellido VARCHAR(50),
+    dni INT,
+    rubro VARCHAR(50),
+    actual BOOLEAN
+);
